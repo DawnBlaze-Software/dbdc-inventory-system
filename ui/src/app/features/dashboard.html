@@ -1,0 +1,15 @@
+<h2 class="page-title">Dashboard</h2>
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="stat-label">Total Products</div>
+    <div class="stat-value">{{ totalProducts() }}</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Stock Items</div>
+    <div class="stat-value">{{ totalStockItems() }}</div>
+  </div>
+  <div class="stat-card" [class.warn]="lowStockCount() > 0">
+    <div class="stat-label">Low Stock Alerts</div>
+    <div class="stat-value">{{ lowStockCount() }}</div>
+  </div>
+</div>

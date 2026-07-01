@@ -1,0 +1,19 @@
+<div class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-brand">DBDC Inventory</div>
+    <nav class="sidebar-nav">
+      <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/inventory" routerLinkActive="active">Inventory</a>
+      <a routerLink="/products" routerLinkActive="active">Products</a>
+      <a routerLink="/categories" routerLinkActive="active">Categories</a>
+      <a routerLink="/suppliers" routerLinkActive="active">Suppliers</a>
+    </nav>
+    <div class="sidebar-footer">
+      <span class="user-name">{{ currentUser()?.fullName }}</span>
+      <button class="btn-logout" (click)="logout()">Logout</button>
+    </div>
+  </aside>
+  <main class="content">
+    <router-outlet />
+  </main>
+</div>

@@ -1,0 +1,6 @@
+@DbdcInventory.API_HostAddress = http://localhost:5105
+
+GET {{DbdcInventory.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
