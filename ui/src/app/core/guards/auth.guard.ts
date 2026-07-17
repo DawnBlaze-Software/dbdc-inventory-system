@@ -8,7 +8,7 @@ export const authGuard: CanActivateFn = () => {
 
   if (auth.isAuthenticated()) return true;
 
-  router.navigate(['/auth/login']);
+  router.navigate(['/auth']);
   return false;
 };
 
@@ -17,7 +17,7 @@ export const roleGuard = (...roles: string[]): CanActivateFn => () => {
   const router = inject(Router);
 
   if (!auth.isAuthenticated()) {
-    router.navigate(['/auth/login']);
+    router.navigate(['/auth']);
     return false;
   }
 
