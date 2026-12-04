@@ -1,0 +1,21 @@
+export interface PaginatedResult<T> {
+  items: T[];
+  totalCount: number;
+  page: number;
+  pageSize: number;
+  totalPages: number;
+  hasPreviousPage: boolean;
+  hasNextPage: boolean;
+}
+
+export interface PaginationRequest {
+  page?: number;
+  pageSize?: number;
+  search?: string;
+}
+
+export interface ApiResponse {
+  success: boolean;
+  message?: string;
+  errors?: string[];
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DbdcInventory.API/DbdcInventory.API.csproj" />
+    <Project Path="src/DbdcInventory.Application/DbdcInventory.Application.csproj" />
+    <Project Path="src/DbdcInventory.Domain/DbdcInventory.Domain.csproj" />
+    <Project Path="src/DbdcInventory.Infrastructure/DbdcInventory.Infrastructure.csproj" />
+  </Folder>
+</Solution>
